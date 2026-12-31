@@ -122,6 +122,10 @@ Open the SQL query files in the `sql` folder using SQLite or a compatible SQL ed
 
 Open the Power BI `.pbix` file in Power BI Desktop to explore the dashboard interactively.
 
+### 7.View Reports and Charts
+
+Explore the Reports, Charts, and screenshots folder.
+
 **Note:** The SQLite database and original dataset files may need to be downloaded separately if they are not included in this repository.
 
 ## Skills Demonstrated
