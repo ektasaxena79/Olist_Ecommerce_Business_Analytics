@@ -51,6 +51,17 @@ The goal is to transform raw e-commerce data into meaningful business insights t
 - Top 10 States by Customer Count
 - On-Time vs Late Delivery Performance
 
+## Key Business Insights
+
+- Total orders analyzed: 99,441.
+- Delivered orders: 96,478.
+- Total payment value: R$16.01 million.
+- Average order value: R$160.99.
+- Analyzed customer distribution across Brazilian states.
+- Identified top-performing product categories.
+- Evaluated payment method preferences.
+- Analyzed delivery performance and customer reviews.
+  
 ## Project Structure
 
 ```text
