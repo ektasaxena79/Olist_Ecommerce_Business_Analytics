@@ -63,8 +63,7 @@ Olist-Ecommerce-Analytics/
 │   └── Olist_Ecommerce_Business_Analytics.pbix
 ├── Reports/
 ├── Charts/
-├── Screenshots/
-│   └── Olist_Dashboard.png
+├── Screenshots
 └── README.md
 ```
 
