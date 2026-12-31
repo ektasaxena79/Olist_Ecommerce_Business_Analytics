@@ -88,6 +88,42 @@ Olist Brazilian E-Commerce Public Dataset.
 
 The dataset contains information about orders, customers, payments, products, sellers, reviews, and deliveries.
 
+## How to Run the Project
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/ektasaxena79/Olist_Ecommerce_Business_Analytics.git
+```
+
+### 2. Open the Project Folder
+
+```bash
+cd Olist_Ecommerce_Business_Analytics
+```
+
+### 3. Install Python Libraries
+
+```bash
+pip install pandas numpy matplotlib seaborn
+```
+
+### 4. Run Python Analysis
+
+```bash
+python Python/analysis.py
+```
+
+### 5. Run SQL Analysis
+
+Open the SQL query files in the `sql` folder using SQLite or a compatible SQL editor.
+
+### 6. Open the Power BI Dashboard
+
+Open the Power BI `.pbix` file in Power BI Desktop to explore the dashboard interactively.
+
+**Note:** The SQLite database and original dataset files may need to be downloaded separately if they are not included in this repository.
+
 ## Skills Demonstrated
 
 - Data Cleaning
