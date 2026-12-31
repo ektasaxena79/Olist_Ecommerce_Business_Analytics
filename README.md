@@ -9,18 +9,26 @@ The goal is to transform raw e-commerce data into meaningful business insights t
 ## Business Objectives
 
 - Analyze overall order and payment performance.
+- Identify monthly sales and revenue trends.
+- Understand customer purchasing behavior.
 - Identify top-performing product categories.
-- Understand customer distribution across Brazilian states.
-- Analyze monthly revenue trends.
-- Evaluate payment method preferences.
-- Compare on-time and late delivery performance.
+- Analyze customer distribution by state.
+- Evaluate delivery performance.
+- Identify opportunities for business improvement.
 
 ## Technologies Used
 
-- **SQL:** SQLite
-- **Python:** Pandas, NumPy, Matplotlib, Seaborn
-- **Visualization:** Microsoft Power BI
-- **Development Tools:** VS Code, Git, GitHub
+| Technology | Purpose |
+|---|---|
+| SQL | Data querying and business analysis |
+| Python | Data cleaning and analysis |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Power BI | Interactive dashboard |
+| SQLite | Database management |
+| Git & GitHub | Version control and project hosting |
 
 ## Key Project Metrics
 
@@ -33,12 +41,13 @@ The goal is to transform raw e-commerce data into meaningful business insights t
 
 ## Project Workflow
 
-1. Dataset collection and database creation.
-2. Data exploration and cleaning using Python.
-3. Business analysis using SQL queries.
-4. Exploratory data analysis and visualization.
-5. Power BI dashboard development.
-6. Business insights and reporting.
+1. Data collection from the Olist e-commerce dataset.
+2. Data import and database creation using SQLite.
+3. SQL queries for business analysis.
+4. Data cleaning and analysis using Python.
+5. Exploratory data analysis and chart generation.
+6. Interactive dashboard development using Power BI.
+7. Business insights and reporting.
 
 ## Dashboard Features
 
@@ -53,34 +62,39 @@ The goal is to transform raw e-commerce data into meaningful business insights t
 
 ## Key Business Insights
 
-- Total orders analyzed: 99,441.
-- Delivered orders: 96,478.
-- Total payment value: R$16.01 million.
-- Average order value: R$160.99.
-- Analyzed customer distribution across Brazilian states.
-- Identified top-performing product categories.
-- Evaluated payment method preferences.
-- Analyzed delivery performance and customer reviews.
+- The project contains 99,441 orders, of which 96,478 were delivered.
+- Total recorded payment value is approximately R$16.01 million.
+- Average order value is approximately R$160.99.
+- Monthly revenue analysis helps identify business trends.
+- Payment method analysis helps understand customer payment preferences.
+- Product category analysis identifies major revenue contributors.
+- State-level analysis highlights important customer markets.
+- Delivery analysis helps evaluate logistics performance.
   
 ## Project Structure
 
 ```text
-Olist-Ecommerce-Analytics/
+Olist_Ecommerce_Business_Analytics/
 │
 ├── SQL/
+│   └── SQL_Analysis.sql
+│
 ├── Python/
-│   └── analysis.py
+│   ├── analysis.py
+│   └── requirements.txt
+│
 ├── PowerBI/
 │   └── Olist_Ecommerce_Business_Analytics.pbix
+│
 ├── Reports/
+│
 ├── Charts/
-├── Screenshots
+│
+├── Screenshots/
+│
 └── README.md
+
 ```
-
-## Business Insights
-
-The project examines sales trends, payment preferences, customer distribution, product category performance, and delivery outcomes to support data-driven business decisions.
 
 ## Dataset
 
@@ -130,17 +144,21 @@ Explore the Reports, Charts, and screenshots folder.
 
 ## Skills Demonstrated
 
-- Data Cleaning
+- SQL querying and database management
+- Data cleaning and preprocessing
 - Exploratory Data Analysis (EDA)
-- SQL Query Writing
-- Data Aggregation
-- Python Data Analysis
-- Data Visualization
-- Power BI Dashboard Development
-- Business Intelligence
+- Python data analysis
+- Business intelligence
+- Data visualization
+- KPI development
+- Business problem-solving
+- Data storytelling
+- Git and GitHub
 
 ## Author
 
-B.Tech Computer Science Student 
+Ekta Saxena
+
+B.Tech Computer Science Student | 2027
 
 **Project:** Olist E-Commerce Business Analytics
